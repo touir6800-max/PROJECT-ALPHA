@@ -1,0 +1,6 @@
+{
+  "name": "مكتب الموثق زيتوني حسام — Maître Zitouni Houssam, Notaire",
+  "description": "الموقع الرسمي لمكتب الموثق زيتوني حسام بالمسيلة، الجزائر — ضابط عمومي مكلف بتوثيق وحفظ الحقوق. Site officiel de l'Étude de Maître Zitouni Houssam, Notaire à M'Sila, Algérie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
